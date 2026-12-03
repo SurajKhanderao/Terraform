@@ -1,0 +1,13 @@
+variable "project_name" { type = string }
+variable "vpc_id" { type = string }
+variable "public_subnet_ids" { type = list(string) }
+variable "backend_subnet_ids" { type = list(string) }
+variable "frontend_private_ip" { type = string }
+variable "frontend_instance_id" { type = string }
+variable "frontend_lb_sg_id" { type = string }
+variable "internal_lb_sg_id" { type = string }
+variable "frontend_target_port" { type = number }
+variable "frontend_health_path" { type = string }
+variable "backend_instance_id" { type = string }
+variable "backend_target_port" { type = number }
+variable "backend_health_path" { type = string }

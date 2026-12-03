@@ -1,0 +1,10 @@
+variable "project_name" { type = string }
+variable "ami_id" { type = string }
+variable "instance_type" { type = string }
+variable "key_name" { type = string }
+variable "bastion_subnet_id" { type = string }
+variable "frontend_subnet_id" { type = string }
+variable "backend_subnet_id" { type = string }
+variable "bastion_sg_id" { type = string }
+variable "frontend_sg_id" { type = string }
+variable "backend_sg_id" { type = string }
