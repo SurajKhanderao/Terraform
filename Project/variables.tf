@@ -15,12 +15,12 @@ variable "subnets" {
 
 variable "frontend_ports" {
   type    = list(any)
-  default = [22, 80, 443]
+  default = [80, 443]
 }
 
 variable "backend_ports" {
   type    = list(any)
-  default = [22, 80, 443, 5000]
+  default = [80, 443, 5000]
 }
 
 variable "lb_ports" {
