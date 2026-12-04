@@ -1,0 +1,61 @@
+
+aws_region   = "eu-west-1"
+project_name = "three-tier"
+vpc_cidr     = "10.0.0.0/16"
+
+subnets = {
+  public_subnet_1a = {
+    cidr_block        = "10.0.1.0/24"
+    availability_zone = "eu-west-1a"
+    Name              = "public-subnet-1a"
+  }
+  public_subnet_1b = {
+    cidr_block        = "10.0.2.0/24"
+    availability_zone = "eu-west-1b"
+    Name              = "public-subnet-1b"
+  }
+  private_frontend_1a = {
+    cidr_block        = "10.0.11.0/24"
+    availability_zone = "eu-west-1a"
+    Name              = "private-frontend-1a"
+  }
+  private_frontend_1b = {
+    cidr_block        = "10.0.12.0/24"
+    availability_zone = "eu-west-1b"
+    Name              = "private-frontend-1b"
+  }
+  private_backend_1a = {
+    cidr_block        = "10.0.21.0/24"
+    availability_zone = "eu-west-1a"
+    Name              = "private-backend-1a"
+  }
+  private_backend_1b = {
+    cidr_block        = "10.0.22.0/24"
+    availability_zone = "eu-west-1b"
+    Name              = "private-backend-1b"
+  }
+  private_db_1a = {
+    cidr_block        = "10.0.31.0/24"
+    availability_zone = "eu-west-1a"
+    Name              = "private-db-1a"
+  }
+  private_db_1b = {
+    cidr_block        = "10.0.32.0/24"
+    availability_zone = "eu-west-1b"
+    Name              = "private-db-1b"
+  }
+}
+
+key_name = "Suraj"
+
+# Replace with your actual public IP followed by /32.
+bastion_allowed_ssh_cidrs = ["203.0.113.10/32"]
+
+# Use AMIs that already have your frontend/backend applications configured.
+frontend_ami_id = "ami-REPLACE_FRONTEND"
+backend_ami_id  = "ami-REPLACE_BACKEND"
+
+instance_type = "t3.micro"
+
+db_name     = "test_db"
+db_username = "suraj"
